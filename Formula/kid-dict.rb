@@ -13,9 +13,9 @@ class KidDict < Formula
 
     # 在 bin 目录下生成全局命令行快捷启动脚本 `kid-dict`
     (bin/"kid-dict").write_env_script(
-      Formula["python@3.12"].opt_bin/"python3",
+      formula_opt_bin("python@3.12")/"python3.12",
       "#{libexec}/app.py",
-      PATH: "#{Formula["python@3.12"].opt_bin}:$PATH"
+      PATH: "#{formula_opt_bin("python@3.12")}:$PATH",
     )
   end
 
@@ -43,6 +43,6 @@ class KidDict < Formula
   end
 
   test do
-    system "#{bin}/kid-dict", "--help"
+    system bin/"kid-dict", "--help"
   end
 end

@@ -1,8 +1,8 @@
 class KidDict < Formula
   desc "极简英汉词典 · 本地离线、毫秒响应、英美双发音"
   homepage "https://github.com/python012/kid-dict"
-  url "https://github.com/python012/kid-dict/releases/download/v1.1.0/kid-dict-v1.1.0.tar.gz"
-  sha256 "7b1c24996f5801288440599d4fab3f97cad96e803ca2ef548a64503095d9f6a2"
+  url "https://github.com/python012/kid-dict/releases/download/v1.1.1/kid-dict-v1.1.1.tar.gz"
+  sha256 "aa10f04bd5eae7fa9bf03bb15cd33ebeb218b20d9ba0a85958ba734cd23110f6"
   license "MIT"
 
   depends_on "python@3.12"
